@@ -1,0 +1,8 @@
+Order ID: O0001
+Username: 123
+Timestamp: 2026-02-18 23:35:28
+
+Items:
+- USB-C Cable | qty=1 | unit=9.99 | subtotal=9.99
+
+TOTAL: 9.99

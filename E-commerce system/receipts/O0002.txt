@@ -1,0 +1,11 @@
+Order ID: O0002
+Username: 123
+Timestamp: 2026-02-19 00:03:22
+
+Items:
+- USB-C Cable | qty=1 | unit=9.99 | subtotal=9.99
+- Notebook | qty=2 | unit=3.20 | subtotal=6.40
+- Pen | qty=5 | unit=1.50 | subtotal=7.50
+- Phone Case | qty=1 | unit=11.99 | subtotal=11.99
+
+TOTAL: 35.88

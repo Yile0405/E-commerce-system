@@ -1,0 +1,44 @@
+[
+  {
+    "product_id": "P1001",
+    "name": "USB-C Cable",
+    "price": 9.99,
+    "stock": 28,
+    "description": "1m braided cable"
+  },
+  {
+    "product_id": "P1002",
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "stock": 15,
+    "description": "2.4GHz ergonomic mouse"
+  },
+  {
+    "product_id": "P1003",
+    "name": "Laptop Stand",
+    "price": 24.5,
+    "stock": 10,
+    "description": "Adjustable aluminum stand"
+  },
+  {
+    "product_id": "P1004",
+    "name": "Notebook",
+    "price": 3.2,
+    "stock": 48,
+    "description": "A5 grid notebook"
+  },
+  {
+    "product_id": "P1005",
+    "name": "Pen",
+    "price": 1.5,
+    "stock": 95,
+    "description": "Blue pen"
+  },
+  {
+    "product_id": "P1010",
+    "name": "Phone Case",
+    "price": 11.99,
+    "stock": 19,
+    "description": "iPhone 17 Pro case"
+  }
+]
